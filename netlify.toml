@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/complete/*"
+  to = "https://suggestqueries.google.com/complete/:splat"
+  status = 200
+  force = true
